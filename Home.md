@@ -2,7 +2,7 @@
 
 The editor is build using Bootstrap 4 and jQuery.
 
-The editor html is located in editor.html and to load the demo editor the following scripts are included.
+The editor html is located in index.html and to load the demo editor the following scripts are included.
 
 
 ```html
@@ -121,7 +121,7 @@ var TextInput = $.extend({}, Input, {
 );
 ```
 
-Inputs also require a template that is defined as a <script> tag in the editor html (inside editor.html) with the id `smaller-input-inputname` for example for text input is `smaller-input-textinput` and is defined as
+Inputs also require a template that is defined as a <script> tag in the editor html (inside index.html) with the id `smaller-input-inputname` for example for text input is `smaller-input-textinput` and is defined as
 
 ```js
 <script id="smaller-input-textinput" type="text/html">
